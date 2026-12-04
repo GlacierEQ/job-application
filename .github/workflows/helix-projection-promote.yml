@@ -81,6 +81,9 @@ jobs:
       - name: Validate estate-intelligence privacy and freshness boundaries
         run: node scripts/validate-estate-intelligence.mjs
 
+      - name: Apply complete web design stylesheets to rendered HTML
+        run: node scripts/apply-complete-web-design.mjs
+
       - name: Validate existing V17 hiring surface
         run: node site-v15/scripts/validate.mjs
 
