@@ -144,4 +144,8 @@ test('Helix sync workflow keeps PR and push runs pinned while opting scheduled/m
   assert.match(syncWorkflow, /HELIX_REFRESH_LATEST/);
   assert.match(syncWorkflow, /schedule/);
   assert.match(syncWorkflow, /workflow_dispatch/);
+  const applyIdx = syncWorkflow.indexOf('node scripts/apply-complete-web-design.mjs');
+  const validateIdx = syncWorkflow.indexOf('node site-v15/scripts/validate.mjs');
+  assert.ok(applyIdx > 0, 'sync workflow must apply complete web design stylesheets after rendering');
+  assert.ok(validateIdx > applyIdx, 'apply-complete-web-design.mjs must run before site-v15/scripts/validate.mjs');
 });

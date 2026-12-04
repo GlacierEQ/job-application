@@ -20,6 +20,7 @@ on:
       - "scripts/validate-company-constellation.mjs"
       - "scripts/harden-public-proof-surface.mjs"
       - "scripts/validate-public-proof-surface.mjs"
+      - "scripts/apply-complete-web-design.mjs"
       - "site-v15/**"
       - "vercel.json"
       - ".github/workflows/helix-projection-sync.yml"
@@ -43,6 +44,7 @@ on:
       - "scripts/validate-company-constellation.mjs"
       - "scripts/harden-public-proof-surface.mjs"
       - "scripts/validate-public-proof-surface.mjs"
+      - "scripts/apply-complete-web-design.mjs"
       - "site-v15/**"
       - "vercel.json"
       - ".github/workflows/helix-projection-sync.yml"
@@ -120,6 +122,8 @@ jobs:
         run: node scripts/harden-public-proof-surface.mjs
       - name: Validate hardened proof routing and machine discovery
         run: node scripts/validate-public-proof-surface.mjs
+      - name: Apply complete web design stylesheets to rendered surfaces
+        run: node scripts/apply-complete-web-design.mjs
       - name: Validate existing V17 hiring surface
         run: node site-v15/scripts/validate.mjs
       - name: Upload compiled projection, receipt, Atlas, intelligence, and company routes
