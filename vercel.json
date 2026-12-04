@@ -63,6 +63,10 @@
   ],
   "rewrites": [
     {
+      "source": "/favicon.ico",
+      "destination": "/assets/favicon.svg"
+    },
+    {
       "source": "/compiler",
       "destination": "/api/compiler?__view=html"
     },

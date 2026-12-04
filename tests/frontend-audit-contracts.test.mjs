@@ -209,3 +209,19 @@ test('CSS layers consolidate .links, .signal-bar, and .site-header without rule 
     'mobile CSS must not hide .signal-inner span:last-child (which contains the phone number)',
   );
 });
+
+test('vercel-build reapplies complete web design stylesheets after evidence-gallery generation before final validation', async () => {
+  const buildScript = await readFile(path.join(ROOT, 'scripts/vercel-build.mjs'), 'utf8');
+  const galleryIdx = buildScript.indexOf('scripts/render-evidence-gallery.mjs');
+  const lastDesignIdx = buildScript.lastIndexOf('scripts/apply-complete-web-design.mjs');
+  const validateIdx = buildScript.indexOf('site-v15/scripts/validate.mjs');
+  assert.ok(galleryIdx > 0, 'vercel-build must render evidence gallery');
+  assert.ok(
+    lastDesignIdx > galleryIdx,
+    'vercel-build must run apply-complete-web-design.mjs after render-evidence-gallery.mjs',
+  );
+  assert.ok(
+    validateIdx > lastDesignIdx,
+    'apply-complete-web-design.mjs must run before site-v15/scripts/validate.mjs',
+  );
+});

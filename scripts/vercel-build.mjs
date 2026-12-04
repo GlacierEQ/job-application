@@ -23,6 +23,7 @@ const steps = [
   ['scripts/render-engineering-experience.mjs'],
   ['scripts/render-engineering-experience.mjs', '--check'],
   ['scripts/link-helix-atlas.mjs'],
+  ['scripts/apply-complete-web-design.mjs'],
   ['scripts/prune-unavailable-github-links.mjs'],
   ['scripts/complete-sitemap.mjs'],
   ['scripts/validate-algerian-display.mjs'],
