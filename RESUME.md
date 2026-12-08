@@ -125,11 +125,11 @@ Earlier Cadet Commander and Search-and-Rescue Ground Team Leader context; an off
 
 ## Technical Profile
 
-**Primary implementation:** Python, TypeScript, JavaScript, SQL, Bash, Node.js, React, Next.js, FastAPI  
+**Architecture practice:** Autonomous multi-agent operating systems; agent control planes with fail-closed governance, idempotent receipts, and dev/prod eval gates; production MCP connector grids; multi-tier memory architectures (working, episodic, semantic, procedural) with SHA-256 provenance chains; stateful runtime execution pipelines  
 **Interfaces + architecture:** REST, JSON-RPC, MCP, JSON Schema, Protocol Buffers, events, state machines, idempotency, authority models, evidence models  
 **Data + documents:** SQLite, PostgreSQL concepts, structured extraction, document generation, provenance, SHA-256 integrity, machine-readable receipts  
 **Delivery + verification:** Git, GitHub Actions, Docker, Vercel, automated testing, static analysis, dependency auditing, deterministic release gates  
-**Evidence-bounded exposure:** Go, Rust, C, C++, CUDA, Swift/Metal, Julia, R, Verilog/SystemVerilog, WebAssembly, Lean 4
+**Implementation substrate:** Python, TypeScript, JavaScript, SQL, Bash; Node.js, React, Next.js, FastAPI; further exposure: Go, Rust, C, C++, CUDA, Swift/Metal, Julia, R, Verilog/SystemVerilog, WebAssembly, Lean 4
 
 ## Timestamped Architecture Chronology
 
